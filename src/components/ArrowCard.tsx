@@ -9,11 +9,17 @@ type Props = {
 
 export default function ArrowCard({ entry, pill, locale = "zh" }: Props) {
   const image = entry.data.image
+  const imageLight = entry.data.image_light
   const summary = locale === "en" ? entry.data.summary_en : entry.data.summary
   return (
     <a href={`/${locale}/${entry.collection}/${entry.slug}`} class="group p-4 gap-3 flex items-center border rounded-lg hover:bg-black/5 hover:dark:bg-white/10 border-black/15 dark:border-white/20 transition-colors duration-300 ease-in-out">
       {image && (
-        <img src={image} alt={entry.data.title} class="shrink-0 w-24 h-14 object-cover rounded border border-black/10 dark:border-white/10" loading="lazy" />
+        <>
+          {imageLight && (
+            <img src={imageLight} alt={entry.data.title} class="shrink-0 w-24 h-14 object-cover rounded border border-black/10 dark:border-white/10 dark:hidden" loading="lazy" decoding="async" width="96" height="56" />
+          )}
+          <img src={image} alt={entry.data.title} class={"shrink-0 w-24 h-14 object-cover rounded border border-black/10 dark:border-white/10" + (imageLight ? " hidden dark:block" : "")} loading="lazy" decoding="async" width="96" height="56" />
+        </>
       )}
       <div class="w-full min-w-0 group-hover:text-black group-hover:dark:text-white blend">
         <div class="flex flex-wrap items-center gap-2">

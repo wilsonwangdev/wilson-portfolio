@@ -12,6 +12,9 @@ tags:
 demoUrl: https://frontend-tools-explorer.vercel.app
 repoUrl: https://github.com/wilsonwangdev/frontend-tools-explorer
 image: "/thumbnails/frontend-tools-explorer.jpg"
+image_light: "/thumbnails/frontend-tools-explorer-light.webp"
+screenshot: "/screenshots/frontend-tools-explorer.webp"
+screenshot_light: "/screenshots/frontend-tools-explorer-light.webp"
 body_en: |
   A curated directory of 40+ modern frontend tools, libraries, and frameworks with instant search and category filtering.
 

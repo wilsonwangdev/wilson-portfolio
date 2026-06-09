@@ -12,6 +12,9 @@ tags:
 demoUrl: https://agent-master-handbook.vercel.app
 repoUrl: https://github.com/wilsonwangdev/agent-master-handbook
 image: "/thumbnails/agent-master-handbook.jpg"
+image_light: "/thumbnails/agent-master-handbook-light.webp"
+screenshot: "/screenshots/agent-master-handbook.webp"
+screenshot_light: "/screenshots/agent-master-handbook-light.webp"
 body_en: |
   A knowledge base and reusable infrastructure for agent practitioners, covering harness engineering, context engineering, and MCP. Includes skills, rules, specs, and patterns that can be embedded into any repository to make it agent-ready.
 

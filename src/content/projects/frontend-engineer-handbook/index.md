@@ -12,6 +12,9 @@ tags:
 demoUrl: https://fe.buildx.fun
 repoUrl: https://github.com/wilsonwangdev/frontend-engineer-handbook
 image: "/thumbnails/frontend-engineer-handbook.jpg"
+image_light: "/thumbnails/frontend-engineer-handbook-light.webp"
+screenshot: "/screenshots/frontend-engineer-handbook.webp"
+screenshot_light: "/screenshots/frontend-engineer-handbook-light.webp"
 body_en: |
   A concise Chinese-language handbook on the essential knowledge a frontend engineer needs in the AI era. It does three things: tells you what you need to know in 2026 (and what's obsolete), provides an AI-delegable task list, and offers hands-on practice through building a mini bundler, framework, and agent app.
 

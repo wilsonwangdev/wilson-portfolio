@@ -12,6 +12,9 @@ tags:
 demoUrl: https://ax.wilsonhandbook.online
 repoUrl: https://github.com/wilsonwangdev/agent-experience-guide
 image: "/thumbnails/agent-experience-guide.jpg"
+image_light: "/thumbnails/agent-experience-guide-light.webp"
+screenshot: "/screenshots/agent-experience-guide.webp"
+screenshot_light: "/screenshots/agent-experience-guide-light.webp"
 body_en: |
   The web's fastest-growing user base isn't human — it's AI agents. Just as UX taught us to design for users and DX for developers, AX (Agent Experience) is the discipline of designing for agents.
 

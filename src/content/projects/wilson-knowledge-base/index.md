@@ -12,6 +12,9 @@ tags:
 demoUrl: https://kb.wilsonhandbook.online
 repoUrl: https://github.com/wilsonwangdev/wilson-knowledge-base
 image: "/thumbnails/wilson-knowledge-base.jpg"
+image_light: "/thumbnails/wilson-knowledge-base-light.webp"
+screenshot: "/screenshots/wilson-knowledge-base.webp"
+screenshot_light: "/screenshots/wilson-knowledge-base-light.webp"
 body_en: |
   A personal knowledge management practice. Core workflow: manual curation + AI-assisted organization → structured notes → Quartz v4.5.2 static site → deployed on Vercel.
 

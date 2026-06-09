@@ -13,6 +13,9 @@ const projects = defineCollection({
     demoUrl: z.string().optional(),
     repoUrl: z.string().optional(),
     image: z.string().optional(),
+    image_light: z.string().optional(),
+    screenshot: z.string().optional(),
+    screenshot_light: z.string().optional(),
   }),
 })
 

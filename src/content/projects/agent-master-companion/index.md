@@ -12,6 +12,9 @@ tags:
 demoUrl: https://agent-master-companion.vercel.app
 repoUrl: https://github.com/wilsonwangdev/agent-master-companion
 image: "/thumbnails/agent-master-companion.jpg"
+image_light: "/thumbnails/agent-master-companion-light.webp"
+screenshot: "/screenshots/agent-master-companion.webp"
+screenshot_light: "/screenshots/agent-master-companion-light.webp"
 body_en: |
   A lightweight macOS menubar app for agent practitioners. Scans project folders to discover agent instruction, context, and rule files across 14 tools including Claude Code, Cursor, Copilot, and Codex.
 

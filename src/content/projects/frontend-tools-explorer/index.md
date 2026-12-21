@@ -9,7 +9,7 @@ tags:
 - Tools
 - Directory
 - Astro
-demoUrl: https://frontend-tools-explorer.vercel.app
+demoUrl: https://frontend-tools-explorer.pages.dev/
 repoUrl: https://github.com/wilsonwangdev/frontend-tools-explorer
 image: "/thumbnails/frontend-tools-explorer.jpg"
 image_light: "/thumbnails/frontend-tools-explorer-light.webp"

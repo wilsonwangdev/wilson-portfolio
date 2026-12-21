@@ -9,7 +9,7 @@ tags:
 - Engineering
 - Handbook
 - Next.js
-demoUrl: https://fe.buildx.fun
+demoUrl: https://fe.wilsonhandbook.online/
 repoUrl: https://github.com/wilsonwangdev/frontend-engineer-handbook
 image: "/thumbnails/frontend-engineer-handbook.jpg"
 image_light: "/thumbnails/frontend-engineer-handbook-light.webp"

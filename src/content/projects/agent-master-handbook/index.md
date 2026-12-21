@@ -9,7 +9,7 @@ tags:
 - Agent
 - Handbook
 - Knowledge Base
-demoUrl: https://agent-master-handbook.vercel.app
+demoUrl: https://agent-master-handbook.pages.dev/
 repoUrl: https://github.com/wilsonwangdev/agent-master-handbook
 image: "/thumbnails/agent-master-handbook.jpg"
 image_light: "/thumbnails/agent-master-handbook-light.webp"

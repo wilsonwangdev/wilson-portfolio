@@ -9,7 +9,7 @@ tags:
 - Agent
 - Tool
 - Swift
-demoUrl: https://agent-master-companion.vercel.app
+demoUrl: https://wilsonwangdev.github.io/agent-master-companion/
 repoUrl: https://github.com/wilsonwangdev/agent-master-companion
 image: "/thumbnails/agent-master-companion.jpg"
 image_light: "/thumbnails/agent-master-companion-light.webp"
